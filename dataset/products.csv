@@ -1,0 +1,501 @@
+product_id,product_name,category,sub_category,brand,cost_price,selling_price
+PROD000001,Nivea Lipstick,Beauty,Lipstick,Nivea,38172.52,45601.97
+PROD000002,Allen Solly Shirt,Fashion,Shirt,Allen Solly,13718.88,18703.36
+PROD000003,Loreal Lipstick,Beauty,Lipstick,Loreal,44011.27,53430.2
+PROD000004,Nivea Shampoo,Beauty,Shampoo,Nivea,32782.04,43694.06
+PROD000005,Nilkamal Table,Furniture,Table,Nilkamal,19867.8,27385.5
+PROD000006,Prestige Storage Box,Home & Kitchen,Storage Box,Prestige,49173.74,54762.06
+PROD000007,Allen Solly Kurta,Fashion,Kurta,Allen Solly,33200.7,40703.05
+PROD000008,Nivea Lipstick,Beauty,Lipstick,Nivea,13908.29,18012.53
+PROD000009,Prestige Storage Box,Home & Kitchen,Storage Box,Prestige,13323.94,17386.61
+PROD000010,OnePlus Tablet,Electronics,Tablet,OnePlus,16432.36,21884.67
+PROD000011,Wonderchef Dinner Set,Home & Kitchen,Dinner Set,Wonderchef,27881.61,33049.09
+PROD000012,Cello Storage Box,Home & Kitchen,Storage Box,Cello,12824.13,15438.67
+PROD000013,Samsung Air Fryer,Appliances,Air Fryer,Samsung,33111.66,40543.12
+PROD000014,HarperCollins Biography,Books,Biography,HarperCollins,17099.52,20912.97
+PROD000015,Ikea Bed,Furniture,Bed,Ikea,16627.12,19836.24
+PROD000016,OnePlus Smart Watch,Electronics,Smart Watch,OnePlus,33853.6,44590.91
+PROD000017,Pearson Self Help,Books,Self Help,Pearson,26907.36,30159.67
+PROD000018,Milton Pressure Cooker,Home & Kitchen,Pressure Cooker,Milton,15495.85,21077.46
+PROD000019,Adidas Badminton Racket,Sports,Badminton Racket,Adidas,15835.6,18665.55
+PROD000020,Penguin Fiction,Books,Fiction,Penguin,19050.49,22681.32
+PROD000021,Allen Solly Saree,Fashion,Saree,Allen Solly,10804.72,12503.94
+PROD000022,Dove Perfume,Beauty,Perfume,Dove,6417.92,7486.61
+PROD000023,Apple Mobile,Electronics,Mobile,Apple,42634.27,52485.44
+PROD000024,Philips Vacuum Cleaner,Appliances,Vacuum Cleaner,Philips,637.08,742.06
+PROD000025,SG Yoga Mat,Sports,Yoga Mat,SG,40453.8,53120.84
+PROD000026,Mamaearth Lipstick,Beauty,Lipstick,Mamaearth,32701.05,35998.96
+PROD000027,Levis Shoes,Fashion,Shoes,Levis,13827.18,17476.0
+PROD000028,Urban Ladder Bed,Furniture,Bed,Urban Ladder,29529.85,36841.98
+PROD000029,Milton Pressure Cooker,Home & Kitchen,Pressure Cooker,Milton,47572.5,55751.42
+PROD000030,Godrej Table,Furniture,Table,Godrej,6836.45,9464.37
+PROD000031,Pearson Fiction,Books,Fiction,Pearson,36644.8,47935.78
+PROD000032,McGraw Hill Academic,Books,Academic,McGraw Hill,21333.81,27077.5
+PROD000033,Mamaearth Shampoo,Beauty,Shampoo,Mamaearth,34465.48,38031.29
+PROD000034,Cosco Cricket Bat,Sports,Cricket Bat,Cosco,117.81,143.89
+PROD000035,Levis Jeans,Fashion,Jeans,Levis,46196.49,52455.99
+PROD000036,Loreal Perfume,Beauty,Perfume,Loreal,26870.5,34630.42
+PROD000037,Loreal Shampoo,Beauty,Shampoo,Loreal,29048.4,37728.78
+PROD000038,HarperCollins Fiction,Books,Fiction,HarperCollins,25154.23,29397.82
+PROD000039,Durian Bed,Furniture,Bed,Durian,40942.19,46609.65
+PROD000040,Yonex Yoga Mat,Sports,Yoga Mat,Yonex,16734.87,22223.75
+PROD000041,OnePlus Tablet,Electronics,Tablet,OnePlus,39538.91,45556.01
+PROD000042,Puma Saree,Fashion,Saree,Puma,46379.31,58982.86
+PROD000043,Wonderchef Dinner Set,Home & Kitchen,Dinner Set,Wonderchef,10694.54,13178.76
+PROD000044,Adidas Cricket Bat,Sports,Cricket Bat,Adidas,11456.33,13066.92
+PROD000045,OnePlus Mobile,Electronics,Mobile,OnePlus,2591.0,3212.04
+PROD000046,Dove Shampoo,Beauty,Shampoo,Dove,42509.12,54348.84
+PROD000047,Milton Dinner Set,Home & Kitchen,Dinner Set,Milton,49123.53,58540.95
+PROD000048,Pearson Biography,Books,Biography,Pearson,37029.53,43288.5
+PROD000049,Nivia Cricket Bat,Sports,Cricket Bat,Nivia,45928.56,55945.69
+PROD000050,Puma Shoes,Fashion,Shoes,Puma,6737.2,8943.75
+PROD000051,Boat Mobile,Electronics,Mobile,Boat,9846.22,10872.77
+PROD000052,Wonderchef Pressure Cooker,Home & Kitchen,Pressure Cooker,Wonderchef,26481.09,30387.79
+PROD000053,Philips Microwave,Appliances,Microwave,Philips,17031.26,22009.47
+PROD000054,Samsung Tablet,Electronics,Tablet,Samsung,29906.43,37569.28
+PROD000055,Milton Mixer,Home & Kitchen,Mixer,Milton,42637.3,50670.46
+PROD000056,HarperCollins Academic,Books,Academic,HarperCollins,15132.88,19237.33
+PROD000057,Philips Vacuum Cleaner,Appliances,Vacuum Cleaner,Philips,44036.88,59616.92
+PROD000058,Godrej Chair,Furniture,Chair,Godrej,42616.48,57291.65
+PROD000059,Loreal Shampoo,Beauty,Shampoo,Loreal,16927.43,23248.56
+PROD000060,Puma Shoes,Fashion,Shoes,Puma,6756.64,7773.64
+PROD000061,Philips Washing Machine,Appliances,Washing Machine,Philips,47529.71,55137.22
+PROD000062,Nilkamal Sofa,Furniture,Sofa,Nilkamal,36310.39,49804.75
+PROD000063,IFB Microwave,Appliances,Microwave,IFB,13457.92,16212.77
+PROD000064,Levis Jeans,Fashion,Jeans,Levis,40581.9,56404.35
+PROD000065,Wonderchef Storage Box,Home & Kitchen,Storage Box,Wonderchef,24642.53,31769.07
+PROD000066,Penguin Biography,Books,Biography,Penguin,12333.4,15136.97
+PROD000067,Nivia Football,Sports,Football,Nivia,43095.15,53191.54
+PROD000068,Godrej Bed,Furniture,Bed,Godrej,49565.81,57902.41
+PROD000069,McGraw Hill Fiction,Books,Fiction,McGraw Hill,26839.69,31664.94
+PROD000070,Ikea Sofa,Furniture,Sofa,Ikea,44613.5,51117.66
+PROD000071,Pearson Self Help,Books,Self Help,Pearson,38085.38,49571.37
+PROD000072,Dove Face Wash,Beauty,Face Wash,Dove,11921.97,15712.13
+PROD000073,Whirlpool Vacuum Cleaner,Appliances,Vacuum Cleaner,Whirlpool,48876.35,59506.33
+PROD000074,Levis Shirt,Fashion,Shirt,Levis,24543.68,30498.56
+PROD000075,Samsung Mobile,Electronics,Mobile,Samsung,9965.06,11254.97
+PROD000076,Whirlpool Washing Machine,Appliances,Washing Machine,Whirlpool,48848.17,64944.4
+PROD000077,Allen Solly Jeans,Fashion,Jeans,Allen Solly,33960.05,47107.33
+PROD000078,Lakme Shampoo,Beauty,Shampoo,Lakme,23369.43,26004.05
+PROD000079,Sony Tablet,Electronics,Tablet,Sony,46357.19,62850.73
+PROD000080,Godrej Bed,Furniture,Bed,Godrej,27205.38,30197.77
+PROD000081,Penguin Self Help,Books,Self Help,Penguin,31502.39,38489.44
+PROD000082,Ikea Chair,Furniture,Chair,Ikea,15084.74,20176.72
+PROD000083,Nilkamal Table,Furniture,Table,Nilkamal,32886.11,39371.0
+PROD000084,Biba Kurta,Fashion,Kurta,Biba,43197.76,49239.21
+PROD000085,S Chand Self Help,Books,Self Help,S Chand,39438.39,45731.4
+PROD000086,Puma Shoes,Fashion,Shoes,Puma,5073.9,6372.16
+PROD000087,Sony Mobile,Electronics,Mobile,Sony,11776.12,15809.4
+PROD000088,Pearson Self Help,Books,Self Help,Pearson,29396.57,32439.2
+PROD000089,Whirlpool Washing Machine,Appliances,Washing Machine,Whirlpool,21311.93,27620.36
+PROD000090,Mamaearth Perfume,Beauty,Perfume,Mamaearth,22914.1,28339.88
+PROD000091,Sony Smart Watch,Electronics,Smart Watch,Sony,21769.21,30298.84
+PROD000092,Nilkamal Table,Furniture,Table,Nilkamal,5890.44,8131.04
+PROD000093,Boat Tablet,Electronics,Tablet,Boat,19433.44,23005.68
+PROD000094,Puma Kurta,Fashion,Kurta,Puma,14306.97,17113.79
+PROD000095,Mamaearth Face Wash,Beauty,Face Wash,Mamaearth,11282.22,14305.17
+PROD000096,LG Refrigerator,Appliances,Refrigerator,LG,4635.45,5315.22
+PROD000097,Yonex Yoga Mat,Sports,Yoga Mat,Yonex,16952.64,20808.78
+PROD000098,Samsung Headphones,Electronics,Headphones,Samsung,21092.27,29047.51
+PROD000099,Milton Cookware,Home & Kitchen,Cookware,Milton,25327.82,33615.53
+PROD000100,Levis Kurta,Fashion,Kurta,Levis,1686.3,2023.76
+PROD000101,Dove Perfume,Beauty,Perfume,Dove,16840.74,23285.14
+PROD000102,McGraw Hill Self Help,Books,Self Help,McGraw Hill,46968.03,59294.98
+PROD000103,Biba Shirt,Fashion,Shirt,Biba,31262.32,42813.76
+PROD000104,HarperCollins Biography,Books,Biography,HarperCollins,36106.95,46573.73
+PROD000105,Nivea Face Wash,Beauty,Face Wash,Nivea,44982.01,51048.48
+PROD000106,S Chand Fiction,Books,Fiction,S Chand,3016.4,4213.04
+PROD000107,Nivea Face Wash,Beauty,Face Wash,Nivea,37302.58,46979.52
+PROD000108,Urban Ladder Wardrobe,Furniture,Wardrobe,Urban Ladder,36656.21,41446.96
+PROD000109,Samsung Mobile,Electronics,Mobile,Samsung,18667.69,20922.14
+PROD000110,IFB Vacuum Cleaner,Appliances,Vacuum Cleaner,IFB,11342.54,13766.24
+PROD000111,IFB Microwave,Appliances,Microwave,IFB,21947.08,29898.55
+PROD000112,Penguin Academic,Books,Academic,Penguin,36774.02,43485.02
+PROD000113,Godrej Bed,Furniture,Bed,Godrej,49621.0,68155.31
+PROD000114,Samsung Washing Machine,Appliances,Washing Machine,Samsung,47985.35,53073.88
+PROD000115,Milton Mixer,Home & Kitchen,Mixer,Milton,16519.27,18298.62
+PROD000116,Biba Saree,Fashion,Saree,Biba,48526.53,53410.49
+PROD000117,Nike Saree,Fashion,Saree,Nike,4478.98,5165.59
+PROD000118,Boat Tablet,Electronics,Tablet,Boat,21508.38,24770.39
+PROD000119,Loreal Shampoo,Beauty,Shampoo,Loreal,1385.01,1543.55
+PROD000120,Nivia Badminton Racket,Sports,Badminton Racket,Nivia,33501.22,46265.6
+PROD000121,Philips Air Fryer,Appliances,Air Fryer,Philips,49880.51,64684.3
+PROD000122,Nivea Body Lotion,Beauty,Body Lotion,Nivea,14997.03,17505.4
+PROD000123,Biba Kurta,Fashion,Kurta,Biba,31974.22,43833.49
+PROD000124,Cello Cookware,Home & Kitchen,Cookware,Cello,44921.44,53010.17
+PROD000125,Apple Mobile,Electronics,Mobile,Apple,39065.87,48164.72
+PROD000126,Ikea Table,Furniture,Table,Ikea,47706.84,65622.02
+PROD000127,Wonderchef Mixer,Home & Kitchen,Mixer,Wonderchef,4406.98,5062.64
+PROD000128,Whirlpool Refrigerator,Appliances,Refrigerator,Whirlpool,43057.57,56478.43
+PROD000129,Boat Headphones,Electronics,Headphones,Boat,13718.87,18152.66
+PROD000130,Levis Shirt,Fashion,Shirt,Levis,14728.85,19199.44
+PROD000131,Durian Table,Furniture,Table,Durian,14404.22,15934.94
+PROD000132,LG Washing Machine,Appliances,Washing Machine,LG,43025.53,49327.19
+PROD000133,Apple Mobile,Electronics,Mobile,Apple,12851.16,15194.94
+PROD000134,HarperCollins Self Help,Books,Self Help,HarperCollins,9080.91,10027.64
+PROD000135,Prestige Dinner Set,Home & Kitchen,Dinner Set,Prestige,38354.28,45717.73
+PROD000136,Loreal Face Wash,Beauty,Face Wash,Loreal,4354.05,5475.57
+PROD000137,Philips Refrigerator,Appliances,Refrigerator,Philips,17658.44,23485.81
+PROD000138,OnePlus Laptop,Electronics,Laptop,OnePlus,27724.26,37318.92
+PROD000139,Philips Vacuum Cleaner,Appliances,Vacuum Cleaner,Philips,5793.8,7312.37
+PROD000140,Whirlpool Refrigerator,Appliances,Refrigerator,Whirlpool,28342.26,33634.77
+PROD000141,OnePlus Laptop,Electronics,Laptop,OnePlus,39155.45,48134.45
+PROD000142,Loreal Face Wash,Beauty,Face Wash,Loreal,26501.79,30294.66
+PROD000143,Nilkamal Bed,Furniture,Bed,Nilkamal,32517.98,39378.4
+PROD000144,IFB Microwave,Appliances,Microwave,IFB,48476.78,62786.89
+PROD000145,Yonex Cricket Bat,Sports,Cricket Bat,Yonex,43612.17,53217.21
+PROD000146,Apple Mobile,Electronics,Mobile,Apple,23880.75,28523.22
+PROD000147,Philips Microwave,Appliances,Microwave,Philips,8197.75,10500.93
+PROD000148,Apple Smart Watch,Electronics,Smart Watch,Apple,5890.38,6659.8
+PROD000149,IFB Microwave,Appliances,Microwave,IFB,39349.99,44862.48
+PROD000150,Loreal Perfume,Beauty,Perfume,Loreal,11832.61,15043.35
+PROD000151,Penguin Self Help,Books,Self Help,Penguin,11404.3,14693.03
+PROD000152,Nilkamal Table,Furniture,Table,Nilkamal,35676.57,46562.6
+PROD000153,OnePlus Mobile,Electronics,Mobile,OnePlus,18118.22,20044.34
+PROD000154,Nivia Dumbbells,Sports,Dumbbells,Nivia,32229.49,40754.01
+PROD000155,Lakme Lipstick,Beauty,Lipstick,Lakme,27035.61,30496.11
+PROD000156,Yonex Badminton Racket,Sports,Badminton Racket,Yonex,37307.87,49717.12
+PROD000157,Adidas Yoga Mat,Sports,Yoga Mat,Adidas,24165.61,29310.34
+PROD000158,McGraw Hill Self Help,Books,Self Help,McGraw Hill,46375.86,63870.11
+PROD000159,Yonex Football,Sports,Football,Yonex,47027.85,60931.49
+PROD000160,Godrej Table,Furniture,Table,Godrej,47769.23,55068.69
+PROD000161,LG Microwave,Appliances,Microwave,LG,5296.73,6083.98
+PROD000162,Prestige Dinner Set,Home & Kitchen,Dinner Set,Prestige,8342.7,10292.09
+PROD000163,Samsung Vacuum Cleaner,Appliances,Vacuum Cleaner,Samsung,5279.72,7026.67
+PROD000164,Whirlpool Air Fryer,Appliances,Air Fryer,Whirlpool,9623.13,12494.41
+PROD000165,Godrej Table,Furniture,Table,Godrej,16620.52,23103.61
+PROD000166,IFB Vacuum Cleaner,Appliances,Vacuum Cleaner,IFB,45977.79,63008.36
+PROD000167,Yonex Football,Sports,Football,Yonex,18641.36,21007.8
+PROD000168,Allen Solly Saree,Fashion,Saree,Allen Solly,23090.55,29784.81
+PROD000169,Boat Laptop,Electronics,Laptop,Boat,41280.64,49775.02
+PROD000170,Pearson Biography,Books,Biography,Pearson,21715.66,24545.3
+PROD000171,Apple Headphones,Electronics,Headphones,Apple,20555.41,23515.14
+PROD000172,Samsung Tablet,Electronics,Tablet,Samsung,42790.74,55154.64
+PROD000173,Boat Mobile,Electronics,Mobile,Boat,25837.62,31693.64
+PROD000174,Nilkamal Table,Furniture,Table,Nilkamal,28251.72,31444.42
+PROD000175,SG Football,Sports,Football,SG,23237.56,29091.49
+PROD000176,Prestige Storage Box,Home & Kitchen,Storage Box,Prestige,8646.74,9931.38
+PROD000177,Penguin Biography,Books,Biography,Penguin,25944.76,36008.6
+PROD000178,Apple Headphones,Electronics,Headphones,Apple,40630.66,48588.42
+PROD000179,OnePlus Laptop,Electronics,Laptop,OnePlus,11500.6,13629.81
+PROD000180,IFB Refrigerator,Appliances,Refrigerator,IFB,5052.8,6334.29
+PROD000181,Allen Solly Shirt,Fashion,Shirt,Allen Solly,5246.78,5928.95
+PROD000182,Dove Lipstick,Beauty,Lipstick,Dove,17842.6,22186.9
+PROD000183,Puma Saree,Fashion,Saree,Puma,22030.4,25215.75
+PROD000184,IFB Microwave,Appliances,Microwave,IFB,37201.28,50376.51
+PROD000185,Urban Ladder Chair,Furniture,Chair,Urban Ladder,18283.38,24718.52
+PROD000186,LG Air Fryer,Appliances,Air Fryer,LG,43170.93,60373.84
+PROD000187,Yonex Cricket Bat,Sports,Cricket Bat,Yonex,21702.58,28730.94
+PROD000188,HarperCollins Programming,Books,Programming,HarperCollins,12552.18,15779.97
+PROD000189,Ikea Chair,Furniture,Chair,Ikea,15146.83,17307.91
+PROD000190,Nivea Perfume,Beauty,Perfume,Nivea,10879.99,12651.61
+PROD000191,HarperCollins Academic,Books,Academic,HarperCollins,30627.43,37405.62
+PROD000192,Sony Tablet,Electronics,Tablet,Sony,15004.95,20625.35
+PROD000193,Boat Tablet,Electronics,Tablet,Boat,17639.92,20486.87
+PROD000194,Adidas Football,Sports,Football,Adidas,1239.32,1704.72
+PROD000195,Loreal Lipstick,Beauty,Lipstick,Loreal,23389.5,30349.93
+PROD000196,Adidas Yoga Mat,Sports,Yoga Mat,Adidas,4296.84,5470.93
+PROD000197,Mamaearth Lipstick,Beauty,Lipstick,Mamaearth,37441.1,44016.16
+PROD000198,Sony Tablet,Electronics,Tablet,Sony,47226.4,55883.05
+PROD000199,Yonex Dumbbells,Sports,Dumbbells,Yonex,46256.87,57274.84
+PROD000200,Prestige Cookware,Home & Kitchen,Cookware,Prestige,23217.91,31506.66
+PROD000201,Prestige Mixer,Home & Kitchen,Mixer,Prestige,35963.96,44418.77
+PROD000202,Nivia Badminton Racket,Sports,Badminton Racket,Nivia,31416.21,39031.22
+PROD000203,Cosco Cricket Bat,Sports,Cricket Bat,Cosco,45059.14,56026.01
+PROD000204,Prestige Pressure Cooker,Home & Kitchen,Pressure Cooker,Prestige,39371.62,49582.37
+PROD000205,SG Dumbbells,Sports,Dumbbells,SG,22407.76,29951.05
+PROD000206,HarperCollins Biography,Books,Biography,HarperCollins,43268.15,56685.25
+PROD000207,Mamaearth Face Wash,Beauty,Face Wash,Mamaearth,7486.53,9462.67
+PROD000208,Milton Cookware,Home & Kitchen,Cookware,Milton,21262.31,28576.34
+PROD000209,Nivea Shampoo,Beauty,Shampoo,Nivea,1609.18,1946.59
+PROD000210,Sony Mobile,Electronics,Mobile,Sony,8655.48,10914.58
+PROD000211,Whirlpool Microwave,Appliances,Microwave,Whirlpool,6109.51,8094.1
+PROD000212,Penguin Biography,Books,Biography,Penguin,24611.49,33663.39
+PROD000213,Milton Cookware,Home & Kitchen,Cookware,Milton,5029.72,6037.68
+PROD000214,HarperCollins Academic,Books,Academic,HarperCollins,16517.94,21342.65
+PROD000215,Durian Sofa,Furniture,Sofa,Durian,20969.63,25848.14
+PROD000216,Apple Mobile,Electronics,Mobile,Apple,29324.42,37350.09
+PROD000217,Nike Shirt,Fashion,Shirt,Nike,27790.78,34436.25
+PROD000218,S Chand Academic,Books,Academic,S Chand,11876.99,15029.6
+PROD000219,Nivia Cricket Bat,Sports,Cricket Bat,Nivia,10464.45,13614.35
+PROD000220,Godrej Bed,Furniture,Bed,Godrej,23055.98,25866.27
+PROD000221,McGraw Hill Programming,Books,Programming,McGraw Hill,41088.73,53296.87
+PROD000222,Apple Smart Watch,Electronics,Smart Watch,Apple,46459.5,62480.35
+PROD000223,Godrej Wardrobe,Furniture,Wardrobe,Godrej,41296.38,55261.08
+PROD000224,S Chand Programming,Books,Programming,S Chand,4934.57,5831.73
+PROD000225,Milton Pressure Cooker,Home & Kitchen,Pressure Cooker,Milton,42806.8,54720.02
+PROD000226,Wonderchef Cookware,Home & Kitchen,Cookware,Wonderchef,35698.26,48154.34
+PROD000227,Wonderchef Dinner Set,Home & Kitchen,Dinner Set,Wonderchef,30370.6,33786.39
+PROD000228,HarperCollins Self Help,Books,Self Help,HarperCollins,8046.43,9701.27
+PROD000229,Godrej Table,Furniture,Table,Godrej,42557.03,47086.06
+PROD000230,Urban Ladder Table,Furniture,Table,Urban Ladder,35204.43,48938.9
+PROD000231,Nivia Cricket Bat,Sports,Cricket Bat,Nivia,29676.95,38531.11
+PROD000232,LG Vacuum Cleaner,Appliances,Vacuum Cleaner,LG,43831.1,48249.38
+PROD000233,Puma Jeans,Fashion,Jeans,Puma,24225.76,27067.77
+PROD000234,Milton Cookware,Home & Kitchen,Cookware,Milton,11577.95,14811.91
+PROD000235,IFB Refrigerator,Appliances,Refrigerator,IFB,13373.03,18433.61
+PROD000236,Penguin Fiction,Books,Fiction,Penguin,48596.36,67486.77
+PROD000237,Allen Solly Kurta,Fashion,Kurta,Allen Solly,22234.72,26435.81
+PROD000238,Urban Ladder Sofa,Furniture,Sofa,Urban Ladder,23298.18,32254.73
+PROD000239,Levis Shirt,Fashion,Shirt,Levis,43059.45,48259.5
+PROD000240,Philips Vacuum Cleaner,Appliances,Vacuum Cleaner,Philips,18760.75,23661.8
+PROD000241,Samsung Microwave,Appliances,Microwave,Samsung,18964.09,21948.52
+PROD000242,Milton Storage Box,Home & Kitchen,Storage Box,Milton,34848.41,38378.27
+PROD000243,LG Washing Machine,Appliances,Washing Machine,LG,35824.6,41188.25
+PROD000244,McGraw Hill Self Help,Books,Self Help,McGraw Hill,16353.38,22832.99
+PROD000245,Samsung Microwave,Appliances,Microwave,Samsung,15941.27,19600.44
+PROD000246,Urban Ladder Table,Furniture,Table,Urban Ladder,3345.27,3683.34
+PROD000247,Dove Shampoo,Beauty,Shampoo,Dove,46515.77,56083.88
+PROD000248,Philips Refrigerator,Appliances,Refrigerator,Philips,448.18,500.26
+PROD000249,Apple Headphones,Electronics,Headphones,Apple,25873.52,29796.02
+PROD000250,Samsung Refrigerator,Appliances,Refrigerator,Samsung,35628.48,48635.69
+PROD000251,Philips Refrigerator,Appliances,Refrigerator,Philips,22224.22,25980.35
+PROD000252,Durian Bed,Furniture,Bed,Durian,46712.34,57372.62
+PROD000253,Nilkamal Sofa,Furniture,Sofa,Nilkamal,859.39,1167.17
+PROD000254,Godrej Chair,Furniture,Chair,Godrej,42598.54,54898.73
+PROD000255,Boat Headphones,Electronics,Headphones,Boat,16968.27,18701.98
+PROD000256,S Chand Biography,Books,Biography,S Chand,43011.02,49332.89
+PROD000257,Nike Saree,Fashion,Saree,Nike,31814.99,42664.13
+PROD000258,Allen Solly Jeans,Fashion,Jeans,Allen Solly,38606.41,47148.63
+PROD000259,OnePlus Headphones,Electronics,Headphones,OnePlus,49243.63,58951.75
+PROD000260,Philips Refrigerator,Appliances,Refrigerator,Philips,44423.71,61235.47
+PROD000261,Nilkamal Wardrobe,Furniture,Wardrobe,Nilkamal,49328.48,61987.14
+PROD000262,Ikea Bed,Furniture,Bed,Ikea,12901.8,17804.58
+PROD000263,Pearson Biography,Books,Biography,Pearson,11965.53,14461.53
+PROD000264,Cello Cookware,Home & Kitchen,Cookware,Cello,37933.46,51126.77
+PROD000265,Urban Ladder Sofa,Furniture,Sofa,Urban Ladder,13062.69,15735.61
+PROD000266,Lakme Perfume,Beauty,Perfume,Lakme,41957.26,55702.8
+PROD000267,OnePlus Laptop,Electronics,Laptop,OnePlus,4559.13,5405.5
+PROD000268,Nike Saree,Fashion,Saree,Nike,6723.64,8917.53
+PROD000269,Pearson Fiction,Books,Fiction,Pearson,5246.17,6454.7
+PROD000270,Philips Vacuum Cleaner,Appliances,Vacuum Cleaner,Philips,32812.95,36529.71
+PROD000271,Durian Wardrobe,Furniture,Wardrobe,Durian,41992.17,53965.17
+PROD000272,OnePlus Tablet,Electronics,Tablet,OnePlus,12170.72,14939.58
+PROD000273,SG Cricket Bat,Sports,Cricket Bat,SG,2077.15,2607.16
+PROD000274,Lakme Body Lotion,Beauty,Body Lotion,Lakme,43863.8,56501.19
+PROD000275,Milton Cookware,Home & Kitchen,Cookware,Milton,11410.96,15397.54
+PROD000276,Cello Dinner Set,Home & Kitchen,Dinner Set,Cello,39461.17,49616.96
+PROD000277,Cosco Yoga Mat,Sports,Yoga Mat,Cosco,37169.88,48548.97
+PROD000278,OnePlus Mobile,Electronics,Mobile,OnePlus,19921.87,25117.84
+PROD000279,Loreal Perfume,Beauty,Perfume,Loreal,7734.39,10735.4
+PROD000280,Nilkamal Sofa,Furniture,Sofa,Nilkamal,38745.25,50265.08
+PROD000281,Cello Mixer,Home & Kitchen,Mixer,Cello,49944.57,65650.23
+PROD000282,Cosco Football,Sports,Football,Cosco,45237.4,54419.09
+PROD000283,Biba Kurta,Fashion,Kurta,Biba,41479.42,55244.49
+PROD000284,Urban Ladder Bed,Furniture,Bed,Urban Ladder,852.19,1057.44
+PROD000285,Cosco Yoga Mat,Sports,Yoga Mat,Cosco,26929.09,30796.94
+PROD000286,Wonderchef Dinner Set,Home & Kitchen,Dinner Set,Wonderchef,14334.76,16909.89
+PROD000287,Cosco Football,Sports,Football,Cosco,38550.94,50108.89
+PROD000288,S Chand Fiction,Books,Fiction,S Chand,29979.53,37951.51
+PROD000289,Durian Wardrobe,Furniture,Wardrobe,Durian,18000.94,20497.2
+PROD000290,OnePlus Laptop,Electronics,Laptop,OnePlus,49514.34,68972.83
+PROD000291,Cello Pressure Cooker,Home & Kitchen,Pressure Cooker,Cello,19907.84,23628.42
+PROD000292,Yonex Cricket Bat,Sports,Cricket Bat,Yonex,47555.64,53147.62
+PROD000293,Adidas Football,Sports,Football,Adidas,786.03,898.43
+PROD000294,Cosco Cricket Bat,Sports,Cricket Bat,Cosco,42991.54,58109.75
+PROD000295,SG Cricket Bat,Sports,Cricket Bat,SG,30981.16,43210.72
+PROD000296,Ikea Table,Furniture,Table,Ikea,26893.06,35287.15
+PROD000297,Philips Microwave,Appliances,Microwave,Philips,47597.71,55871.5
+PROD000298,SG Badminton Racket,Sports,Badminton Racket,SG,31769.78,41521.78
+PROD000299,Penguin Biography,Books,Biography,Penguin,24278.57,27582.1
+PROD000300,SG Yoga Mat,Sports,Yoga Mat,SG,19759.92,23858.42
+PROD000301,SG Yoga Mat,Sports,Yoga Mat,SG,8121.35,11145.31
+PROD000302,Levis Jeans,Fashion,Jeans,Levis,5134.86,5885.58
+PROD000303,S Chand Academic,Books,Academic,S Chand,3093.84,3495.34
+PROD000304,Nike Kurta,Fashion,Kurta,Nike,33523.23,43868.94
+PROD000305,Urban Ladder Wardrobe,Furniture,Wardrobe,Urban Ladder,589.75,674.98
+PROD000306,Nike Kurta,Fashion,Kurta,Nike,6627.47,8236.79
+PROD000307,Wonderchef Mixer,Home & Kitchen,Mixer,Wonderchef,43702.83,58746.96
+PROD000308,Loreal Shampoo,Beauty,Shampoo,Loreal,11952.4,13676.87
+PROD000309,OnePlus Mobile,Electronics,Mobile,OnePlus,39354.31,50697.59
+PROD000310,Nivia Cricket Bat,Sports,Cricket Bat,Nivia,9751.83,12273.89
+PROD000311,Philips Refrigerator,Appliances,Refrigerator,Philips,45875.65,52521.03
+PROD000312,Nike Saree,Fashion,Saree,Nike,8551.47,9985.62
+PROD000313,Godrej Table,Furniture,Table,Godrej,35948.15,44090.5
+PROD000314,Puma Saree,Fashion,Saree,Puma,10823.88,14647.82
+PROD000315,Prestige Dinner Set,Home & Kitchen,Dinner Set,Prestige,25280.07,33896.07
+PROD000316,IFB Microwave,Appliances,Microwave,IFB,24913.16,29450.77
+PROD000317,Nilkamal Chair,Furniture,Chair,Nilkamal,46138.42,55990.88
+PROD000318,Nivia Dumbbells,Sports,Dumbbells,Nivia,39686.16,44845.92
+PROD000319,McGraw Hill Programming,Books,Programming,McGraw Hill,18750.51,21987.99
+PROD000320,Urban Ladder Table,Furniture,Table,Urban Ladder,16707.94,20149.41
+PROD000321,Sony Tablet,Electronics,Tablet,Sony,43730.06,59501.93
+PROD000322,Prestige Cookware,Home & Kitchen,Cookware,Prestige,30520.69,42519.99
+PROD000323,Allen Solly Saree,Fashion,Saree,Allen Solly,23725.74,27900.51
+PROD000324,Godrej Wardrobe,Furniture,Wardrobe,Godrej,17683.74,20807.23
+PROD000325,Mamaearth Body Lotion,Beauty,Body Lotion,Mamaearth,49028.96,61824.45
+PROD000326,Allen Solly Jeans,Fashion,Jeans,Allen Solly,10556.13,13343.44
+PROD000327,Urban Ladder Chair,Furniture,Chair,Urban Ladder,25605.56,29741.29
+PROD000328,Milton Cookware,Home & Kitchen,Cookware,Milton,15027.33,16609.83
+PROD000329,McGraw Hill Programming,Books,Programming,McGraw Hill,42824.51,55821.46
+PROD000330,Wonderchef Pressure Cooker,Home & Kitchen,Pressure Cooker,Wonderchef,8527.78,11800.28
+PROD000331,Nivea Perfume,Beauty,Perfume,Nivea,39418.22,52806.44
+PROD000332,Apple Laptop,Electronics,Laptop,Apple,31723.86,38692.27
+PROD000333,Urban Ladder Bed,Furniture,Bed,Urban Ladder,7748.83,8854.06
+PROD000334,Pearson Programming,Books,Programming,Pearson,36732.82,41509.57
+PROD000335,Pearson Programming,Books,Programming,Pearson,34994.93,42378.7
+PROD000336,Mamaearth Body Lotion,Beauty,Body Lotion,Mamaearth,40012.31,53496.59
+PROD000337,Yonex Football,Sports,Football,Yonex,24483.4,30426.39
+PROD000338,OnePlus Laptop,Electronics,Laptop,OnePlus,29162.08,35257.51
+PROD000339,Adidas Football,Sports,Football,Adidas,46767.42,54348.77
+PROD000340,Whirlpool Refrigerator,Appliances,Refrigerator,Whirlpool,8132.73,10005.41
+PROD000341,Philips Refrigerator,Appliances,Refrigerator,Philips,7141.13,8147.89
+PROD000342,Nilkamal Wardrobe,Furniture,Wardrobe,Nilkamal,48647.68,64514.47
+PROD000343,Prestige Cookware,Home & Kitchen,Cookware,Prestige,12451.08,14339.85
+PROD000344,LG Microwave,Appliances,Microwave,LG,24975.79,29478.71
+PROD000345,Cosco Dumbbells,Sports,Dumbbells,Cosco,5861.41,8159.75
+PROD000346,Nivea Perfume,Beauty,Perfume,Nivea,35643.47,39696.97
+PROD000347,Cello Pressure Cooker,Home & Kitchen,Pressure Cooker,Cello,28842.66,35715.87
+PROD000348,Adidas Cricket Bat,Sports,Cricket Bat,Adidas,39992.92,53768.9
+PROD000349,HarperCollins Academic,Books,Academic,HarperCollins,46661.74,60932.24
+PROD000350,Apple Smart Watch,Electronics,Smart Watch,Apple,5159.79,5970.42
+PROD000351,IFB Washing Machine,Appliances,Washing Machine,IFB,9928.11,13380.48
+PROD000352,McGraw Hill Biography,Books,Biography,McGraw Hill,43083.53,49313.54
+PROD000353,Lakme Face Wash,Beauty,Face Wash,Lakme,24359.55,28613.87
+PROD000354,Nivia Badminton Racket,Sports,Badminton Racket,Nivia,26960.01,35362.74
+PROD000355,LG Refrigerator,Appliances,Refrigerator,LG,837.81,1018.69
+PROD000356,Cosco Badminton Racket,Sports,Badminton Racket,Cosco,5271.49,6765.87
+PROD000357,Loreal Lipstick,Beauty,Lipstick,Loreal,12449.16,13820.1
+PROD000358,Pearson Academic,Books,Academic,Pearson,11947.51,13784.18
+PROD000359,Nivia Dumbbells,Sports,Dumbbells,Nivia,47357.41,58246.26
+PROD000360,Apple Smart Watch,Electronics,Smart Watch,Apple,8794.05,11895.15
+PROD000361,Puma Jeans,Fashion,Jeans,Puma,1165.17,1323.5
+PROD000362,Penguin Academic,Books,Academic,Penguin,11168.29,12474.02
+PROD000363,Levis Shirt,Fashion,Shirt,Levis,4918.99,5929.81
+PROD000364,Philips Washing Machine,Appliances,Washing Machine,Philips,33951.36,38327.43
+PROD000365,Biba Kurta,Fashion,Kurta,Biba,46351.86,62414.9
+PROD000366,Pigeon Dinner Set,Home & Kitchen,Dinner Set,Pigeon,30763.78,43068.74
+PROD000367,Ikea Table,Furniture,Table,Ikea,27740.4,37118.41
+PROD000368,Penguin Academic,Books,Academic,Penguin,23836.55,26285.0
+PROD000369,Mamaearth Face Wash,Beauty,Face Wash,Mamaearth,43827.51,49593.79
+PROD000370,Wonderchef Cookware,Home & Kitchen,Cookware,Wonderchef,43011.59,51995.06
+PROD000371,OnePlus Mobile,Electronics,Mobile,OnePlus,40592.19,52450.29
+PROD000372,Nilkamal Table,Furniture,Table,Nilkamal,21659.17,26104.29
+PROD000373,OnePlus Smart Watch,Electronics,Smart Watch,OnePlus,34211.97,44769.03
+PROD000374,Cosco Football,Sports,Football,Cosco,47291.61,65868.43
+PROD000375,Penguin Self Help,Books,Self Help,Penguin,11212.41,14355.58
+PROD000376,Wonderchef Storage Box,Home & Kitchen,Storage Box,Wonderchef,15861.06,19994.55
+PROD000377,HarperCollins Fiction,Books,Fiction,HarperCollins,47309.62,59699.31
+PROD000378,Nilkamal Sofa,Furniture,Sofa,Nilkamal,48453.69,65805.08
+PROD000379,Yonex Badminton Racket,Sports,Badminton Racket,Yonex,48054.32,65536.01
+PROD000380,S Chand Programming,Books,Programming,S Chand,37229.62,42884.16
+PROD000381,SG Football,Sports,Football,SG,22824.86,25501.73
+PROD000382,Penguin Biography,Books,Biography,Penguin,34222.82,42070.84
+PROD000383,Boat Laptop,Electronics,Laptop,Boat,47038.02,53234.01
+PROD000384,Nivia Badminton Racket,Sports,Badminton Racket,Nivia,6856.64,9412.87
+PROD000385,Pigeon Dinner Set,Home & Kitchen,Dinner Set,Pigeon,34236.85,43718.02
+PROD000386,Nivia Dumbbells,Sports,Dumbbells,Nivia,1443.1,1764.55
+PROD000387,Nilkamal Bed,Furniture,Bed,Nilkamal,39810.14,52253.41
+PROD000388,Urban Ladder Bed,Furniture,Bed,Urban Ladder,31971.44,35715.92
+PROD000389,Loreal Body Lotion,Beauty,Body Lotion,Loreal,33609.33,44761.33
+PROD000390,Cello Storage Box,Home & Kitchen,Storage Box,Cello,19737.4,23904.14
+PROD000391,Yonex Yoga Mat,Sports,Yoga Mat,Yonex,315.08,382.68
+PROD000392,Wonderchef Pressure Cooker,Home & Kitchen,Pressure Cooker,Wonderchef,43626.78,54321.23
+PROD000393,Nivea Face Wash,Beauty,Face Wash,Nivea,33991.94,38793.22
+PROD000394,Durian Wardrobe,Furniture,Wardrobe,Durian,25306.1,31473.44
+PROD000395,Cello Dinner Set,Home & Kitchen,Dinner Set,Cello,45209.27,54509.33
+PROD000396,McGraw Hill Self Help,Books,Self Help,McGraw Hill,40647.42,54328.29
+PROD000397,Nilkamal Wardrobe,Furniture,Wardrobe,Nilkamal,43235.22,59618.39
+PROD000398,Yonex Yoga Mat,Sports,Yoga Mat,Yonex,22477.28,26808.83
+PROD000399,SG Cricket Bat,Sports,Cricket Bat,SG,40515.16,45129.47
+PROD000400,Penguin Programming,Books,Programming,Penguin,14937.99,19430.25
+PROD000401,McGraw Hill Biography,Books,Biography,McGraw Hill,8138.18,10654.8
+PROD000402,Philips Refrigerator,Appliances,Refrigerator,Philips,25928.71,30105.21
+PROD000403,Samsung Microwave,Appliances,Microwave,Samsung,1126.66,1390.37
+PROD000404,Allen Solly Shoes,Fashion,Shoes,Allen Solly,21783.2,24631.11
+PROD000405,Puma Jeans,Fashion,Jeans,Puma,35481.62,46919.88
+PROD000406,Wonderchef Storage Box,Home & Kitchen,Storage Box,Wonderchef,17623.34,19800.89
+PROD000407,Loreal Body Lotion,Beauty,Body Lotion,Loreal,16362.55,18517.72
+PROD000408,Nivia Yoga Mat,Sports,Yoga Mat,Nivia,40667.04,48016.18
+PROD000409,Levis Jeans,Fashion,Jeans,Levis,14438.84,19088.58
+PROD000410,HarperCollins Programming,Books,Programming,HarperCollins,9984.82,13430.92
+PROD000411,OnePlus Mobile,Electronics,Mobile,OnePlus,9946.36,13529.75
+PROD000412,Allen Solly Shirt,Fashion,Shirt,Allen Solly,23934.2,32806.88
+PROD000413,Biba Shirt,Fashion,Shirt,Biba,17376.69,23989.46
+PROD000414,Mamaearth Lipstick,Beauty,Lipstick,Mamaearth,40137.58,50154.49
+PROD000415,Mamaearth Body Lotion,Beauty,Body Lotion,Mamaearth,24440.37,29548.95
+PROD000416,Penguin Fiction,Books,Fiction,Penguin,34766.83,41670.11
+PROD000417,Samsung Smart Watch,Electronics,Smart Watch,Samsung,35024.55,39763.76
+PROD000418,Nilkamal Bed,Furniture,Bed,Nilkamal,31148.72,36248.06
+PROD000419,IFB Refrigerator,Appliances,Refrigerator,IFB,23872.53,29867.3
+PROD000420,Cello Storage Box,Home & Kitchen,Storage Box,Cello,6892.12,8533.83
+PROD000421,Puma Shirt,Fashion,Shirt,Puma,6005.3,7209.58
+PROD000422,Puma Shoes,Fashion,Shoes,Puma,14088.99,16425.35
+PROD000423,Cello Storage Box,Home & Kitchen,Storage Box,Cello,13849.26,18483.77
+PROD000424,Prestige Cookware,Home & Kitchen,Cookware,Prestige,22449.68,28080.42
+PROD000425,Penguin Programming,Books,Programming,Penguin,38842.22,45177.0
+PROD000426,Apple Tablet,Electronics,Tablet,Apple,8318.83,10835.18
+PROD000427,Boat Laptop,Electronics,Laptop,Boat,30027.56,40697.41
+PROD000428,Levis Shirt,Fashion,Shirt,Levis,35795.15,42210.4
+PROD000429,Lakme Shampoo,Beauty,Shampoo,Lakme,13462.06,15722.09
+PROD000430,Whirlpool Washing Machine,Appliances,Washing Machine,Whirlpool,46003.24,63702.99
+PROD000431,Philips Air Fryer,Appliances,Air Fryer,Philips,49083.51,60391.86
+PROD000432,Lakme Perfume,Beauty,Perfume,Lakme,14672.22,16303.1
+PROD000433,Puma Shirt,Fashion,Shirt,Puma,44313.06,57605.53
+PROD000434,Nivea Perfume,Beauty,Perfume,Nivea,3761.37,5200.45
+PROD000435,Yonex Badminton Racket,Sports,Badminton Racket,Yonex,2209.03,2443.8
+PROD000436,McGraw Hill Self Help,Books,Self Help,McGraw Hill,46515.54,59121.6
+PROD000437,Apple Mobile,Electronics,Mobile,Apple,3153.98,3957.12
+PROD000438,Godrej Wardrobe,Furniture,Wardrobe,Godrej,15789.23,19167.77
+PROD000439,Nivia Yoga Mat,Sports,Yoga Mat,Nivia,36732.99,50670.02
+PROD000440,Prestige Cookware,Home & Kitchen,Cookware,Prestige,23392.98,25946.82
+PROD000441,Puma Kurta,Fashion,Kurta,Puma,8277.9,9397.06
+PROD000442,Allen Solly Shirt,Fashion,Shirt,Allen Solly,7638.21,9981.12
+PROD000443,Nike Kurta,Fashion,Kurta,Nike,37438.62,49713.95
+PROD000444,LG Air Fryer,Appliances,Air Fryer,LG,23460.85,30849.37
+PROD000445,HarperCollins Biography,Books,Biography,HarperCollins,28377.06,36850.72
+PROD000446,Adidas Badminton Racket,Sports,Badminton Racket,Adidas,48716.49,64646.83
+PROD000447,Levis Saree,Fashion,Saree,Levis,32665.66,39567.63
+PROD000448,S Chand Programming,Books,Programming,S Chand,46914.21,57896.73
+PROD000449,Nivia Dumbbells,Sports,Dumbbells,Nivia,47438.98,57754.71
+PROD000450,Urban Ladder Table,Furniture,Table,Urban Ladder,23116.33,29537.04
+PROD000451,Adidas Badminton Racket,Sports,Badminton Racket,Adidas,23584.91,26954.86
+PROD000452,Apple Tablet,Electronics,Tablet,Apple,34565.37,44717.09
+PROD000453,Durian Wardrobe,Furniture,Wardrobe,Durian,31066.56,34472.49
+PROD000454,Nivia Cricket Bat,Sports,Cricket Bat,Nivia,47228.5,62860.09
+PROD000455,Sony Mobile,Electronics,Mobile,Sony,9970.58,11316.72
+PROD000456,Biba Shirt,Fashion,Shirt,Biba,42694.4,56784.1
+PROD000457,Mamaearth Lipstick,Beauty,Lipstick,Mamaearth,14587.57,18067.92
+PROD000458,Loreal Lipstick,Beauty,Lipstick,Loreal,6532.35,7934.4
+PROD000459,SG Dumbbells,Sports,Dumbbells,SG,23077.76,28636.63
+PROD000460,Wonderchef Dinner Set,Home & Kitchen,Dinner Set,Wonderchef,26739.35,34186.77
+PROD000461,SG Dumbbells,Sports,Dumbbells,SG,23738.76,30200.16
+PROD000462,Prestige Storage Box,Home & Kitchen,Storage Box,Prestige,42469.2,58983.08
+PROD000463,SG Badminton Racket,Sports,Badminton Racket,SG,42933.74,59554.04
+PROD000464,SG Yoga Mat,Sports,Yoga Mat,SG,25546.08,33184.18
+PROD000465,Biba Shirt,Fashion,Shirt,Biba,22905.69,31535.86
+PROD000466,Whirlpool Microwave,Appliances,Microwave,Whirlpool,36801.8,40564.95
+PROD000467,Sony Tablet,Electronics,Tablet,Sony,48135.88,58056.27
+PROD000468,SG Cricket Bat,Sports,Cricket Bat,SG,47457.46,57239.95
+PROD000469,IFB Air Fryer,Appliances,Air Fryer,IFB,28803.62,33501.13
+PROD000470,Wonderchef Cookware,Home & Kitchen,Cookware,Wonderchef,44643.71,49660.45
+PROD000471,Prestige Dinner Set,Home & Kitchen,Dinner Set,Prestige,8430.3,10744.09
+PROD000472,Allen Solly Shoes,Fashion,Shoes,Allen Solly,6256.2,7806.94
+PROD000473,Durian Chair,Furniture,Chair,Durian,20245.68,26372.52
+PROD000474,Apple Tablet,Electronics,Tablet,Apple,26228.86,29888.71
+PROD000475,Godrej Bed,Furniture,Bed,Godrej,43728.74,54600.29
+PROD000476,McGraw Hill Academic,Books,Academic,McGraw Hill,41038.81,49155.19
+PROD000477,Dove Face Wash,Beauty,Face Wash,Dove,46574.17,51245.33
+PROD000478,Samsung Vacuum Cleaner,Appliances,Vacuum Cleaner,Samsung,34899.15,38732.64
+PROD000479,Philips Microwave,Appliances,Microwave,Philips,38507.7,46741.97
+PROD000480,Durian Wardrobe,Furniture,Wardrobe,Durian,2221.44,2746.32
+PROD000481,Wonderchef Storage Box,Home & Kitchen,Storage Box,Wonderchef,41755.36,48932.58
+PROD000482,Boat Smart Watch,Electronics,Smart Watch,Boat,9680.95,13105.1
+PROD000483,OnePlus Smart Watch,Electronics,Smart Watch,OnePlus,19413.18,22951.49
+PROD000484,Biba Jeans,Fashion,Jeans,Biba,11955.83,16507.74
+PROD000485,Pigeon Dinner Set,Home & Kitchen,Dinner Set,Pigeon,43417.09,54120.65
+PROD000486,Adidas Dumbbells,Sports,Dumbbells,Adidas,32353.42,40865.96
+PROD000487,Puma Jeans,Fashion,Jeans,Puma,33580.3,43969.63
+PROD000488,LG Microwave,Appliances,Microwave,LG,38707.24,44857.21
+PROD000489,Milton Dinner Set,Home & Kitchen,Dinner Set,Milton,15615.55,21068.55
+PROD000490,Cosco Cricket Bat,Sports,Cricket Bat,Cosco,47005.53,59434.54
+PROD000491,Cello Mixer,Home & Kitchen,Mixer,Cello,31227.25,42246.99
+PROD000492,Godrej Wardrobe,Furniture,Wardrobe,Godrej,24063.44,27083.09
+PROD000493,Pearson Fiction,Books,Fiction,Pearson,1480.55,2004.74
+PROD000494,Boat Laptop,Electronics,Laptop,Boat,46747.21,58897.54
+PROD000495,Ikea Sofa,Furniture,Sofa,Ikea,25953.1,29163.78
+PROD000496,Ikea Chair,Furniture,Chair,Ikea,4869.68,6055.39
+PROD000497,Apple Laptop,Electronics,Laptop,Apple,20703.95,26861.12
+PROD000498,Urban Ladder Wardrobe,Furniture,Wardrobe,Urban Ladder,36568.13,48047.13
+PROD000499,Sony Mobile,Electronics,Mobile,Sony,2235.27,2778.78
+PROD000500,Loreal Shampoo,Beauty,Shampoo,Loreal,31507.58,40791.96

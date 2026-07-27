@@ -1,0 +1,101 @@
+seller_id,seller_name,city,state,phone,email,rating
+SELL000001,BeautyNest 1,Warangal,Telangana,9325050867,pandyacharita@mohan.net,3.6
+SELL000002,MegaShop 2,Jaipur,Rajasthan,9363874630,ekantika35@jha.net,3.83
+SELL000003,SportsArena 3,Pune,Maharashtra,9914036794,framakrishnan@srivastava-wable.com,4.46
+SELL000004,StyleHub 4,Warangal,Telangana,9015177300,hardikhans@bala.info,3.98
+SELL000005,DigitalStore 5,Kolkata,West Bengal,9723312809,urvashi43@shere.com,4.5
+SELL000006,HomePlus 6,Surat,Gujarat,9090426434,omya45@keer.com,4.85
+SELL000007,DigitalStore 7,Jaipur,Rajasthan,9921497615,chandrannarang@savant.com,3.83
+SELL000008,PrimeRetail 8,Nagpur,Maharashtra,9470587656,baghyawati63@swaminathan-patil.biz,3.65
+SELL000009,PrimeRetail 9,Lucknow,Uttar Pradesh,9585489878,okumar@roy.net,4.64
+SELL000010,DigitalStore 10,Lucknow,Uttar Pradesh,9061245139,kashishkanda@vora.com,3.74
+SELL000011,BeautyNest 11,Coimbatore,Tamil Nadu,9161426974,saanvi64@yohannan.info,4.3
+SELL000012,MegaShop 12,New Delhi,Delhi,9908876272,hthaman@thakur-bava.com,3.98
+SELL000013,SmartDeals 13,Bengaluru,Karnataka,9421293241,hritik30@gokhale-kaur.com,4.96
+SELL000014,DigitalStore 14,Thiruvananthapuram,Kerala,9182217008,wadhwayashodhara@bora.com,4.3
+SELL000015,KitchenKart 15,Noida,Uttar Pradesh,9284019758,charles29@jha.com,4.93
+SELL000016,KitchenKart 16,Chennai,Tamil Nadu,9184379011,deshpandemeera@vaidya.org,4.39
+SELL000017,BookWorld 17,Ahmedabad,Gujarat,9013793173,sjani@ganguly.com,4.29
+SELL000018,SportsArena 18,Coimbatore,Tamil Nadu,9174933317,krishakala@deshmukh.com,4.76
+SELL000019,BeautyNest 19,Thiruvananthapuram,Kerala,9673757440,shravya06@jani.info,4.2
+SELL000020,StyleHub 20,Pune,Maharashtra,9804096607,krattan@chaudhuri.net,3.88
+SELL000021,KitchenKart 21,Madurai,Tamil Nadu,9245972601,samar98@pai-iyer.com,3.72
+SELL000022,BeautyNest 22,Pune,Maharashtra,9259008348,charvishan@gokhale.com,4.11
+SELL000023,MegaShop 23,Thiruvananthapuram,Kerala,9363850545,ayaan40@banik.info,4.14
+SELL000024,SmartDeals 24,Warangal,Telangana,9686301586,unnatidar@bumb.com,4.74
+SELL000025,DigitalStore 25,Kolkata,West Bengal,9881742412,nazarethchaaya@nagy.info,3.83
+SELL000026,BookWorld 26,Madurai,Tamil Nadu,9092948719,theodoregoyal@uppal-subramanian.com,4.44
+SELL000027,PrimeRetail 27,Ahmedabad,Gujarat,9863319691,tmanne@sahota.info,4.53
+SELL000028,UrbanMart 28,Chennai,Tamil Nadu,9944645218,nikita05@kakar-purohit.net,3.96
+SELL000029,SmartDeals 29,Warangal,Telangana,9622363917,duttaupma@mitra-shankar.com,3.57
+SELL000030,TechZone 30,Lucknow,Uttar Pradesh,9961016057,hitesh15@dani.com,4.2
+SELL000031,MegaShop 31,Noida,Uttar Pradesh,9360164152,karnikjonathan@mani.net,3.8
+SELL000032,UrbanMart 32,Nagpur,Maharashtra,9899110600,yadavekiya@mukhopadhyay.com,3.61
+SELL000033,BeautyNest 33,New Delhi,Delhi,9178684198,italwar@sathe.com,3.57
+SELL000034,HomePlus 34,Madurai,Tamil Nadu,9680840384,nathpranit@sagar-bath.org,4.71
+SELL000035,UrbanMart 35,Jaipur,Rajasthan,9169321245,varmayachana@sibal.com,3.54
+SELL000036,MegaShop 36,Jaipur,Rajasthan,9815092053,xbhakta@lanka.com,3.89
+SELL000037,KitchenKart 37,Noida,Uttar Pradesh,9859893773,bailalexander@sood.net,4.33
+SELL000038,SportsArena 38,New Delhi,Delhi,9326484915,nishadesai@bala.info,4.75
+SELL000039,KitchenKart 39,New Delhi,Delhi,9244588217,xchatterjee@wagle.com,3.86
+SELL000040,HomePlus 40,Hyderabad,Telangana,9516218869,cnadkarni@chandra-dass.net,3.88
+SELL000041,HomePlus 41,Ahmedabad,Gujarat,9707436334,ipalla@gopal-saraf.com,4.06
+SELL000042,UrbanMart 42,Noida,Uttar Pradesh,9270933742,zashil65@prakash.org,3.95
+SELL000043,UrbanMart 43,New Delhi,Delhi,9563297541,sanghayochana@puri-thakur.com,3.59
+SELL000044,HomePlus 44,Kochi,Kerala,9218256263,nihal32@agrawal-atwal.biz,3.78
+SELL000045,PrimeRetail 45,Mumbai,Maharashtra,9490308394,jhalak34@dugal-ray.biz,4.56
+SELL000046,StyleHub 46,Lucknow,Uttar Pradesh,9347257743,tkhosla@zacharia.com,4.12
+SELL000047,SmartDeals 47,New Delhi,Delhi,9705751960,mswaminathan@choudhury.com,4.62
+SELL000048,DigitalStore 48,Mumbai,Maharashtra,9191571520,balhaargrover@deol.com,3.71
+SELL000049,SmartDeals 49,Nagpur,Maharashtra,9391634846,zdalal@aurora.com,4.38
+SELL000050,TechZone 50,Ahmedabad,Gujarat,9760108996,gokhalelipika@mangal.com,3.84
+SELL000051,SportsArena 51,Noida,Uttar Pradesh,9904962006,sawhneyeta@mukherjee.com,4.76
+SELL000052,SportsArena 52,Kolkata,West Bengal,9399067275,shivansh76@thakkar-saraf.com,4.0
+SELL000053,PrimeRetail 53,Chennai,Tamil Nadu,9511364057,indalikashyap@minhas.org,3.75
+SELL000054,SportsArena 54,Surat,Gujarat,9367256598,fsodhi@minhas-choudhry.com,3.85
+SELL000055,SmartDeals 55,Kolkata,West Bengal,9283941508,hrajagopalan@kaul.com,4.18
+SELL000056,KitchenKart 56,Kolkata,West Bengal,9220084248,mbalakrishnan@shan.com,4.37
+SELL000057,TechZone 57,New Delhi,Delhi,9194448634,aarav61@krishnan-sathe.com,3.88
+SELL000058,HomePlus 58,Jaipur,Rajasthan,9541930939,uhanda@agate.com,3.81
+SELL000059,HomePlus 59,Jaipur,Rajasthan,9340268607,horakai@ramachandran-pai.com,4.16
+SELL000060,StyleHub 60,Hyderabad,Telangana,9488202277,ydave@panchal-ravi.com,4.44
+SELL000061,BeautyNest 61,Hyderabad,Telangana,9462706997,bahrishravya@mannan.com,3.57
+SELL000062,HomePlus 62,Hyderabad,Telangana,9207898211,abeer54@arora-seshadri.info,4.92
+SELL000063,HomePlus 63,Thiruvananthapuram,Kerala,9037659055,prishabadal@mahal.com,4.15
+SELL000064,StyleHub 64,Hyderabad,Telangana,9241135945,tanmayinath@mallick-dixit.net,3.89
+SELL000065,HomePlus 65,Ahmedabad,Gujarat,9612296314,balaoni@setty.biz,4.83
+SELL000066,BookWorld 66,Pune,Maharashtra,9181930033,rastogimohammed@muni.com,4.0
+SELL000067,StyleHub 67,Noida,Uttar Pradesh,9799943341,jackson29@seth.info,4.97
+SELL000068,StyleHub 68,Kolkata,West Bengal,9315898314,malljason@ganguly-kant.com,3.79
+SELL000069,UrbanMart 69,Ahmedabad,Gujarat,9777780359,gautammohanty@pau-bhatt.net,4.36
+SELL000070,HomePlus 70,Kochi,Kerala,9946717254,yashodharaparsa@ben-dada.info,3.59
+SELL000071,UrbanMart 71,Jaipur,Rajasthan,9853499089,sameshtoor@puri-bala.biz,4.76
+SELL000072,HomePlus 72,Nagpur,Maharashtra,9644291260,iprakash@dhawan.biz,4.99
+SELL000073,UrbanMart 73,Kochi,Kerala,9779239821,tristan14@amble.com,3.83
+SELL000074,BookWorld 74,Jaipur,Rajasthan,9271153952,jeremiah11@rana.com,4.83
+SELL000075,StyleHub 75,Nagpur,Maharashtra,9766426961,aarush71@shukla.com,4.06
+SELL000076,UrbanMart 76,New Delhi,Delhi,9886382412,falguniborah@zachariah.com,4.98
+SELL000077,TechZone 77,Mangaluru,Karnataka,9840952967,bucharyan@more.com,4.04
+SELL000078,DigitalStore 78,New Delhi,Delhi,9323300293,ekiyadin@loke-varty.com,4.33
+SELL000079,TechZone 79,Kolkata,West Bengal,9546284259,jbakshi@grover.com,3.62
+SELL000080,BeautyNest 80,Ahmedabad,Gujarat,9874464425,wsen@bose.com,4.4
+SELL000081,MegaShop 81,Kolkata,West Bengal,9506844617,qkapur@ganguly.com,4.2
+SELL000082,BookWorld 82,Warangal,Telangana,9554974932,csawhney@sha.com,4.62
+SELL000083,SportsArena 83,Jaipur,Rajasthan,9458775253,qabil50@bhatnagar-lad.com,3.76
+SELL000084,KitchenKart 84,Nagpur,Maharashtra,9929171532,esoni@goel.com,4.66
+SELL000085,StyleHub 85,Noida,Uttar Pradesh,9705164876,rajagopalanhema@viswanathan-gaba.com,4.39
+SELL000086,StyleHub 86,Kolkata,West Bengal,9478359966,charvijoshi@naik.net,4.37
+SELL000087,StyleHub 87,Jaipur,Rajasthan,9804146931,unnati74@kara.info,4.13
+SELL000088,BeautyNest 88,Warangal,Telangana,9499817402,gaurangi64@wason-dewan.com,3.93
+SELL000089,PrimeRetail 89,New Delhi,Delhi,9484866029,aishanisuresh@pradhan.net,3.78
+SELL000090,BookWorld 90,Ahmedabad,Gujarat,9473429009,chandanitara@kumar.net,4.86
+SELL000091,KitchenKart 91,Chennai,Tamil Nadu,9339698926,anthony94@khanna-acharya.com,4.35
+SELL000092,StyleHub 92,Madurai,Tamil Nadu,9084962708,chanakyanagarajan@divan-bhargava.com,3.74
+SELL000093,BookWorld 93,Kochi,Kerala,9926388556,gopallad@mishra-sane.com,4.81
+SELL000094,HomePlus 94,Pune,Maharashtra,9345516513,karnikoviya@borah.com,3.94
+SELL000095,HomePlus 95,Surat,Gujarat,9804289866,vaishnavioommen@venkataraman-ben.com,3.88
+SELL000096,KitchenKart 96,Mangaluru,Karnataka,9200433974,chauhanranveer@khatri-sagar.com,3.8
+SELL000097,TechZone 97,Kochi,Kerala,9255121224,settyridhi@bandi.com,4.28
+SELL000098,SmartDeals 98,Thiruvananthapuram,Kerala,9336055475,jeevikadeo@mannan.com,4.31
+SELL000099,BookWorld 99,Hyderabad,Telangana,9885863651,atharv85@narayanan-gala.org,3.74
+SELL000100,UrbanMart 100,Ahmedabad,Gujarat,9222649761,ekapad31@more-kari.com,3.76
